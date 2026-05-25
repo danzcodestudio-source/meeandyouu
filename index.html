@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Our Universe — Forever & Always</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,500;0,600;1,300&family=Poppins:wght@200;300;400;500&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="cursor-glow"></div>
+    <div class="cursor-dot"></div>
+
+    <canvas id="universeCanvas"></canvas>
+    <canvas id="flowerCanvas"></canvas>
+
+    <div id="loader">
+        <div class="loader-content">
+            <div class="heartbeat-icon">❤️</div>
+            <h2 class="loading-text">Loading Our Memories...</h2>
+            <div class="load-bar"><div class="load-progress"></div></div>
+        </div>
+    </div>
+
+    <audio id="ourSong" src="assets/music/our-song.mp3" loop></audio>
+
+    <div class="music-player" id="musicPlayer">
+        <div class="vinyl-disc">🎵</div>
+        <div class="player-controls">
+            <p class="song-title">Our Song</p>
+            <span class="play-status">Click to Play</span>
+        </div>
+    </div>
+
+    <main id="main-content">
+
+        <section id="hero" style="background-image: linear-gradient(rgba(5, 2, 6, 0.7), rgba(5, 2, 6, 0.9)), url('assets/images/hero-bg.jpg');">
+            <div class="hero-overlay"></div>
+            <div class="hero-content">
+                <p class="hero-tagline">OUR UNIVERSE</p>
+                <h1 class="hero-title">You Are The Best Thing In My Universe.</h1>
+                <p class="hero-subtext">In every timeline, every universe, every lifetime... I would still choose you.</p>
+                
+                <div class="hero-buttons">
+                    <button class="btn btn-primary" onclick="scrollToSection('#counter')">Enter Our Memories</button>
+                    <button class="btn btn-outline" id="btnPlayMusic">Play Our Song</button>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <span>Scroll to explore</span>
+                <div class="arrow-down"></div>
+            </div>
+        </section>
+
+        <section id="counter" class="section-padding">
+            <div class="container glass-card text-center">
+                <h2 class="section-title">We Have Been Together For</h2>
+                <div class="timer-grid">
+                    <div class="timer-box"><span id="days">125</span><p>Days</p></div>
+                    <div class="timer-box"><span id="hours">0</span><p>Hours</p></div>
+                    <div class="timer-box"><span id="minutes">0</span><p>Minutes</p></div>
+                    <div class="timer-box"><span id="seconds">00</span><p>Seconds</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section id="love-letter" class="section-padding">
+            <div class="container glass-card letter-box">
+                <span class="letter-accent">✨ Dearest You,</span>
+                <div class="letter-text">
+                    <p>Sejak pertama kali kamu hadir di dalam hidupku, seluruh sudut alam semesta ini terasa jauh lebih terang. Kamu adalah harmoni terindah dari sekian banyak ketukan tak beraturan di dunia ini.</p>
+                    <p>Terima kasih telah menjadi tempat pulang paling nyaman, menjadi tawa di kala sepi, dan menjadi alasan mengapa aku selalu menantikan hari esok. Jarak, waktu, atau rintangan apa pun tidak akan pernah bisa memudarkan rasa ini.</p>
+                    <p class="cursive-text">I love you, now, tomorrow, and until the stars lose their shine.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="timeline" class="section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">Our Cosmic Timeline</h2>
+                <div class="timeline-wrapper">
+                    <div class="timeline-item left glass-card">
+                        <span class="timeline-date">20 Jan 2026</span>
+                        <h3>First Meet ✨</h3>
+                        <p>Hari di mana takdir mempertemukan kita secara tidak sengaja. Pandangan pertama yang mengubah segalanya.</p>
+                    </div>
+                    <div class="timeline-item right glass-card">
+                        <span class="timeline-date">19 Jan 2026</span>
+                        <h3>First Chat 💬</h3>
+                        <p>Obrolan larut malam yang berlanjut hingga subuh. Di sinilah aku tahu kita memiliki frekuensi yang sama.</p>
+                    </div>
+                    <div class="timeline-item left glass-card">
+                        <span class="timeline-date">20 Jan 2026</span>
+                        <h3>Anniversary Moments 🌹</h3>
+                        <p>Merayakan perjalanan cinta kita. Menjanjikan selamanya.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="gallery" class="section-padding">
+            <div class="container">
+                <h2 class="section-title text-center">Captured Universes</h2>
+                <div class="gallery-grid">
+                    <div class="gallery-item glass-card">
+                        <img src="assets/images/memory1.jpg" alt="Memory 1">
+                        <div class="gallery-desc"><h4>Your Beautiful Smile</h4><p>Tempat terfavorit di dunia.</p></div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/images/memory2.jpg" alt="Memory 2">
+                        <div class="gallery-desc"><h4>Warmest Hugs</h4><p>Dekapan peredam badai.</p></div>
+                    </div>
+                    <div class="gallery-item glass-card">
+                        <img src="assets/images/memory3.jpg" alt="Memory 3">
+                        <div class="gallery-desc"><h4>Under The Stars</h4><p>Malam penuh cerita.</p></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="interactive-zone" class="section-padding text-center">
+            <div class="container glass-card interactive-box">
+                <h2 class="section-title">A Gift For My Universe</h2>
+                <p style="margin-bottom: 2rem; color: var(--text-soft);">Tekan tombol di bawah ini untuk mengirimkan rasa cintaku langsung ke layarmu.</p>
+                
+                <div class="interactive-buttons">
+                    <button class="btn btn-primary" id="btnFlowers">Send Fresh Flowers To My Love 🌹</button>
+                    <button class="btn btn-outline" id="btnHeart">Open My Heart ❤️</button>
+                </div>
+            </div>
+        </section>
+
+        <footer>
+            <p>Made with Adan Maulana ❤️ by Someone Who Loves You | Our Universe &copy; 2026</p>
+        </footer>
+
+    </main>
+
+    <div id="messageModal" class="modal">
+        <div class="modal-content glass-card">
+            <span class="close-modal">&times;</span>
+            <div class="modal-body">
+                <h3>You Are My Forever ❤️</h3>
+                <p>Aku hanya ingin mengingatkanmu hari ini, besok, dan seterusnya: Kamu sangat berharga. Jangan pernah merasa sendiri, karena seluruh semestaku ada di dalam genggamanmu.</p>
+                <span class="sparkle-glow">✨✨✨</span>
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
